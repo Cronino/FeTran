@@ -1,0 +1,14 @@
+[package]
+name = "fetran"
+version = "0.1.0"
+edition = "2021"
+description = "Rust-based data transfer helpers for Python projects"
+license = "MIT"
+repository = ""
+
+[lib]
+name = "fetran"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }

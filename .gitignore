@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Rust build artifacts
+target/
+
+# Maturin artifacts
+.wheels/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
